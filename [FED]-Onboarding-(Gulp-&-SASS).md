@@ -1,4 +1,4 @@
-# Front-end Onboarding - Gulp, SASS, AutoPrefixer, and CSSnano Setup
+# Front-end Onboarding - Gulp & SASS Setup
 
 Welcome to the documentation for the Talent Cloud front-end development environment. Congrats on getting your primary dev environment set up. This document contains everything you need to get set up for writing, compiling, and optimizing your CSS.
 
