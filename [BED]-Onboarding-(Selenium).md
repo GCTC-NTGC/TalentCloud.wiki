@@ -35,5 +35,7 @@ In order to run tests once the installation is complete, simply run the `start.b
 
 Can't find a copy of `start.bat`? Copy this into a new file inside of `dev/selenium_testing`:
 
-```@ECHO ON
-start java -Dwebdriver.chrome.driver=C:\dev\selenium_testing\chromedriver.exe -Dselenium.LOGGER.level=WARNING -Dwebdriver.chrome.whitelistedIps="localhost,talentcloud.localhost,tc.gccollab.ca,netbeans.org" -Dwebdriver.chrome.bin="C:\Program Files (x86)\Google\Chrome\Application\chrome.exe" -Dwebdriver.firefox.bin="C:\dev\selenium_testing\geckodriver.exe" -Dwebdriver.edge.driver=C:\dev\selenium_testing\MicrosoftWebDriver.exe -jar C:\dev\selenium_testing\selenium-server-standalone-3.11.0.jar -log log.txt```
+```
+@ECHO ON
+start java -Dwebdriver.chrome.driver=C:\dev\selenium_testing\chromedriver.exe -Dselenium.LOGGER.level=WARNING -Dwebdriver.chrome.whitelistedIps="localhost,talentcloud.localhost,tc.gccollab.ca,netbeans.org" -Dwebdriver.chrome.bin="C:\Program Files (x86)\Google\Chrome\Application\chrome.exe" -Dwebdriver.firefox.bin="C:\dev\selenium_testing\geckodriver.exe" -Dwebdriver.edge.driver=C:\dev\selenium_testing\MicrosoftWebDriver.exe -jar C:\dev\selenium_testing\selenium-server-standalone-3.11.0.jar -log log.txt
+```
