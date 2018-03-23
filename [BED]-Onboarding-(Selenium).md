@@ -15,7 +15,7 @@ Selenium setup can be done by following these steps:
     * start.bat
 * Check `start.bat` to ensure all file paths in the script point to the correct locations (including your Chrome installation).
 * Modify `C:/windows/php.ini` to ensure that `extension=php_curl.dll` is uncommented (this enables `curl`).
-* Inside NetBeans, right click on the TalentCloud project in the Project View and select "Composer" > "Install (Dev)""
+* Inside NetBeans, right click on the TalentCloud project in the Project View and select "Composer" > "Install (Dev)"
 * Inside NetBeans, right click on the TalentCloud project in the Project View and select "Run Selenium Tests"
 * In the resulting pop-up, browse for `selenium-server-standalone-3.11.0.jar`
 * Inside NetBeans Options pane, under the PHP tab, enter the location for your PHPUnit file (`devPHP5.6/phpunit-5.7.27.phar`)
