@@ -12,7 +12,7 @@ Selenium setup can be done by following these steps:
     * [selenium-server-standalone-3.11.0.jar](https://www.seleniumhq.org/download/)
     * [chromedriver.exe](https://chromedriver.storage.googleapis.com/index.html?path=2.37/)
     * [geckodriver.exe](https://github.com/mozilla/geckodriver/releases)
-    * start.bat
+    * [start.bat](#start)
 * Check `start.bat` to ensure all file paths in the script point to the correct locations (including your Chrome installation).
 * Modify `C:/windows/php.ini` to ensure that `extension=php_curl.dll` is uncommented (this enables `curl`).
 * Inside NetBeans, right click on the TalentCloud project in the Project View and select "Composer" > "Install (Dev)"
@@ -30,3 +30,10 @@ The result should cause a Chrome window to open, run the tests and then close ag
 ## Running Tests
 
 In order to run tests once the installation is complete, simply run the `start.bat` file in `dev/selenium_testing`, leave the window open, and run the tests in NetBeans.
+
+## <a id="start"></a> start.bat
+
+Can't find a copy of `start.bat`? Copy this into a new file inside of `dev/selenium_testing`:
+
+```@ECHO ON
+start java -Dwebdriver.chrome.driver=C:\dev\selenium_testing\chromedriver.exe -Dselenium.LOGGER.level=WARNING -Dwebdriver.chrome.whitelistedIps="localhost,talentcloud.localhost,tc.gccollab.ca,netbeans.org" -Dwebdriver.chrome.bin="C:\Program Files (x86)\Google\Chrome\Application\chrome.exe" -Dwebdriver.firefox.bin="C:\dev\selenium_testing\geckodriver.exe" -Dwebdriver.edge.driver=C:\dev\selenium_testing\MicrosoftWebDriver.exe -jar C:\dev\selenium_testing\selenium-server-standalone-3.11.0.jar -log log.txt```
