@@ -1,6 +1,6 @@
-# Definitions for tracking progress of developer stories
+# Definitions For Tracking Progress of Developer Stories
 
-## Definition of ready
+## Definition of Ready
 Run through this checklist before assigning the story to a developer.
 
 * User story written
@@ -9,7 +9,7 @@ Run through this checklist before assigning the story to a developer.
 * Story broken down into tasks by dev team
 * Story points estimated by dev team
 
-## Definition of developer done
+## Definition of Developer Done
 Run through this checklist before passing the story off to product owner for review.
 
 * Code is internationalized and localized (placeholder text for French)
@@ -19,7 +19,7 @@ Run through this checklist before passing the story off to product owner for rev
 * Code peer reviewed
 * Merge code to Master
 
-## Definition of product owner done
+## Definition of Product Owner Done
 Run through this checklist before accepting a story as done
 
 * Compare implementation against designs
