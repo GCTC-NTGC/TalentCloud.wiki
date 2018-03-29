@@ -4,7 +4,14 @@ Welcome to the documentation for the Talent Cloud front-end development environm
 
 Want to hop right in? [Check out our installation instructions](#install).
 
-## Key Dependencies
+## Key Dependencies (Benefit vs. Bloat)
+
+The key benefits of this system are:
+* Organised CSS
+* Extended CSS Functionality (Nesting, Variables, Mixins, etc.)
+* No Serverside Dependency Footprint
+* Automated Browser Support
+* Automated CSS Compression & Optimization
 
 By including SASS, Autoprefixer, and CSSnano, the following primary dependencies have been added to the project:
 * Node (NPM)
