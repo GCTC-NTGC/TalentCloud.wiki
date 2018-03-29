@@ -1,1 +1,0 @@
-[Key Dependencies (Benefit vs. Bloat)](https://github.com/GCTC-NTGC/TalentCloud/wiki/%5BFED%5D-Onboarding-(Gulp-&-SASS)#key-dependencies-benefit-vs-bloat)
