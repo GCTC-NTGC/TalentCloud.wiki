@@ -11,8 +11,8 @@ By including SASS, Autoprefixer, and CSSnano, the following primary dependencies
 * Gulp
 
 SASS, Autoprefixer, and CSSnano require the following dependencies that are ignored by the project's `.gitignore` file:
-* Gulp Notify
-* PostCSS
+* Gulp Notify (Desktop Notifications)
+* PostCSS (Runs Autoprefixer, CSSnano)
 * Other Software Dependencies in `node_modules`
 
 ## Key Technologies & Methodologies
