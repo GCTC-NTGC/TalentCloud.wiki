@@ -7,20 +7,20 @@ Want to hop right in? [Check out our installation instructions](#install).
 ## Key Dependencies (Benefit vs. Bloat)
 
 The key benefits of this system are:
-* Organised CSS
-* Extended CSS Functionality (Nesting, Variables, Mixins, etc.)
-* No Serverside Dependency Footprint
-* Automated Browser Support
-* Automated CSS Compression & Optimization
+* organised CSS
+* extended CSS functionality (nesting, variables, mixins, etc.)
+* no server side dependency footprint
+* automated browser prefix support (e.g. `-webkit-`, `-moz-`)
+* automated CSS compression & optimization
 
 By including SASS, Autoprefixer, and CSSnano, the following primary dependencies have been added to the project:
-* Node (NPM)
-* Gulp
+* Node (NPM, installs Gulp and dependencies)
+* Gulp (runs the system)
 
 SASS, Autoprefixer, and CSSnano require the following dependencies that are ignored by the project's `.gitignore` file:
-* Gulp Notify (Desktop Notifications)
-* PostCSS (Runs Autoprefixer, CSSnano)
-* Other Software Dependencies in `node_modules`
+* Gulp Notify (desktop notifications)
+* PostCSS (runs Autoprefixer, CSSnano)
+* other software dependencies in `node_modules`
 
 ## Key Technologies & Methodologies
 
