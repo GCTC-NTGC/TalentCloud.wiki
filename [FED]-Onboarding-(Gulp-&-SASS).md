@@ -4,6 +4,17 @@ Welcome to the documentation for the Talent Cloud front-end development environm
 
 Want to hop right in? [Check out our installation instructions](#install).
 
+## Key Dependencies
+
+By including SASS, Autoprefixer, and CSSnano, the following primary dependencies have been added to the project:
+* Node (NPM)
+* Gulp
+
+SASS, Autoprefixer, and CSSnano require the following dependencies that are ignored by the project's `.gitignore` file:
+* Gulp Notify
+* PostCSS
+* Other Software Dependencies in `node_modules`
+
 ## Key Technologies & Methodologies
 
 Below is a list of the technologies we're using and why we're using them. Have an idea on how things can be improved or want to ask a question? Let's chat!
