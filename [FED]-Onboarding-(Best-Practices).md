@@ -1,15 +1,17 @@
 # Front-end Onboarding - Best Practices
 
-This document outlines proposals for key areas of front-end development that attempt to enhance and improve efficiency on the project.
-
 [Browser Compatibility](https://github.com/GCTC-NTGC/TalentCloud/wiki/%5BFED%5D-Onboarding-(Best-Practices)#browser-compatibility) **|** [Responsive Design & Media Queries](https://github.com/GCTC-NTGC/TalentCloud/wiki/%5BFED%5D-Onboarding-(Best-Practices)#responsive-design--media-queries) **|** [SASS Basics](https://github.com/GCTC-NTGC/TalentCloud/wiki/%5BFED%5D-Onboarding-(Best-Practices)#sass-basics)
+
+***
+
+This document outlines proposals for key areas of front-end development that attempt to enhance and improve efficiency on the project.
 
 ## Browser Compatibility
 
 Documenting browser support allows team members, users, and stakeholders to expect certain features and bugs. Browser support should be determined by our core user groups and what browsers they use.
 
-**Talent Cloud officially supports the following browsers:**
-* All Current Modern Browsers (see below)
+> Talent Cloud officially supports the following browsers:
+> * All Current Modern Browsers (see below)
 
 Browser support for CSS rules can be found here: [Can I Use](https://caniuse.com/)
 
@@ -164,8 +166,32 @@ SCSS
 
 #### Mixins
 
-TBD
+Mixins are used to create a reusable block of CSS attributes. This can be useful for maintaining consistency across various UI elements (e.g. padding, margins, borders, etc.) Mixins are created by specifying `@mixin name($variable)`. 
 
+A Mixin looks like:
+```
+@mixin spacing($value) {
+    margin: $value auto;
+    padding: $value 2rem;
+}
+```
+... and can then be used:
+```
+.block__element--modifier {
+   @include spacing(5rem);
+   height: 100%;
+}
+```
 #### Functions
 
-TBD
+There are a slew of handy functions included in SASS that allow you to modify values in useful ways. A full list of these functions can be found here: [SASS Functions](https://sass-lang.com/documentation/Sass/Script/Functions.html).
+
+A few useful functions:
+
+* `lighten($color, $amount)` : Makes a color lighter.
+* `darken($color, $amount)` : Makes a color darker.
+* `saturate($color, $amount)` : Makes a color more saturated.
+* `desaturate($color, $amount)` : Makes a color less saturated.
+* `opacify($color, $amount) / fade-in($color, $amount)` : Makes a color more opaque.
+* `transparentize($color, $amount) / fade-out($color, $amount)` : Makes a color more transparent.
+
