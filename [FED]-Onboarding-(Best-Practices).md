@@ -85,6 +85,8 @@ Responsive classes are written as such:
 
 ## SASS Basics
 
+[Full SASS Guide](https://sass-lang.com/guide)
+
 ### Imports
 
 Imports are used to pull in other `.scss` files. This is the foundation behind allowing us to use the atom, molecule, and organism structure for our style files. By separating our CSS into smaller, more manageable chunks, we can increase discoverability and minimize ripple effects when changing code. 
