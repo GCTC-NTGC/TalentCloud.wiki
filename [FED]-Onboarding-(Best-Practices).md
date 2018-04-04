@@ -6,7 +6,7 @@ This document outlines proposals for key areas of front-end development that att
 
 Documenting browser support allows team members, users, and stakeholders to expect certain features and bugs. Browser support should be determined by our core user groups and what browsers they use.
 
-Talent Cloud officially supports the following browsers:
+**Talent Cloud officially supports the following browsers:**
 * All Current Modern Browsers (see below)
 
 Browser support for CSS rules can be found here: [Can I Use](https://caniuse.com/)
@@ -81,19 +81,82 @@ Responsive classes are written as such:
 
 ## SASS Basics
 
-TBD
-
 ### Imports
 
-TBD
+Imports are used to pull in other `.scss` files. This is the foundation behind allowing us to use the atom, molecule, and organism structure for our style files. By separating our CSS into smaller, more manageable chunks, we can increase discoverability and minimize ripple effects when changing code. 
+
+Imports are performed using the following syntax: `@import "RELATIVE PATH TO FILE/sample-atom-01";`
+
+**Note that you don't need to include the file extension.**
 
 ### Variables
 
-TBD
+When possible, evaluate whether the value you are using in CSS should be a variable as opposed to an individual value. Is this value consistent elsewhere? Should it be? If yes, add it as a SASS variable so that it can be used and altered quickly. 
+
+SASS variables are created using the following syntax:
+`$variable-name: value;`
+
+Variables can then be used like this:
+`height: $variable-name;`
+
+There are specific cases where variables are required to be parsed differently. This occurs, for example, when using variables within media queries. When a variable needs to be used in this situation, use the following syntax to ensure it's parsed properly: `#{$variable}`.
 
 ### Nesting
 
-TBD
+Nesting provides us with the opportunity to create clean, concise CSS without the need to repeat class names. Selectors can be nested within each other and are then compiled to the CSS you would write normally by SASS.
+
+For example:
+```
+CSS
+
+.block__element--modifier {
+    height: 100%;
+}
+
+.block__element--modifier.active {
+    background: red;
+}
+
+.block__element--modifier:after {
+    display: block;
+    content: " ";
+    height: 100%;
+    position: absolute;
+    width: 100%;
+}
+
+@media #{$p-tablet} {
+    .block__element--modifier {
+        height: 50%;
+    }
+}
+```
+
+... can be written in SASS like this:
+```
+SCSS
+
+.block__element--modifier {
+    height: 100%;
+
+    @media #{$p-tablet} {
+        height: 50%;
+    }
+
+    &.active {
+        background: red;
+    }
+
+    &:after {
+        display: block;
+        content: " ";
+        height: 100%;
+        position: absolute;
+        width: 100%;
+    }
+
+}
+```
 
 ### Other Fun Features
 
