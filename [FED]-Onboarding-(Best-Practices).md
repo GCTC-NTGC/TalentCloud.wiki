@@ -77,7 +77,7 @@ Responsive classes are written as such:
 * `.small-1of2` (Phones)
 * `.med-4of5` (Portrait Tablets)
 * `.lg-3of10` (Landscape Tablets)
-* `.xl-5of12` (TVs)
+* `.xl-5of12` (Large Desktops)
 
 ## SASS Basics
 
