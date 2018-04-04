@@ -2,6 +2,8 @@
 
 This document outlines proposals for key areas of front-end development that attempt to enhance and improve efficiency on the project.
 
+[Browser Compatibility](https://github.com/GCTC-NTGC/TalentCloud/wiki/%5BFED%5D-Onboarding-(Best-Practices)#browser-compatibility), [Responsive Design & Media Queries](https://github.com/GCTC-NTGC/TalentCloud/wiki/%5BFED%5D-Onboarding-(Best-Practices)#responsive-design--media-queries), [SASS Basics](https://github.com/GCTC-NTGC/TalentCloud/wiki/%5BFED%5D-Onboarding-(Best-Practices)#sass-basics) 
+
 ## Browser Compatibility
 
 Documenting browser support allows team members, users, and stakeholders to expect certain features and bugs. Browser support should be determined by our core user groups and what browsers they use.
