@@ -23,7 +23,7 @@ Next, follow these steps to get things up and running:
   * All paths in the tutorial should be changed to point to your `dev` folder instead of the default installation locations.
   * If this step gives you trouble, try downloading a fresh copy of the MySQL server [here](https://dev.mysql.com/downloads/mysql/).
 * Open MySQL Workbench and connect to the root server.
-* Run the script provided in ??? to create the TalentCloud database.
+* Run the SQL script provided to create the TalentCloud database.
   * Create a user with the username and password set to `talentcloud`
   * Provide it all permissions for the `talentcloud` schema.
 * Test the database connection:
@@ -31,5 +31,5 @@ Next, follow these steps to get things up and running:
   * Username: `talentcloud`
   * Password: `talentcloud`
   * Default Schema: `talentcloud`
-* Clone the `master` branch [here]() using the HTTPS method into `C:\dev\htdocs\GCTC-NTGC\`
+* Clone the `master` branch [here](https://github.com/GCTC-NTGC/TalentCloud.git) using the HTTPS method into `C:\dev\htdocs\GCTC-NTGC\`
 * Create a branch from master and join the fray.
