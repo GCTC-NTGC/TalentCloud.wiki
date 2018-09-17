@@ -46,8 +46,8 @@ This page is used to track security control implementation and documentation for
 |**IA-2**|Identification and Authentication (Organizational Users)|Inherited|
 |**IA-4**|Identifier Management|Inherited|
 |**IA-5**|Authenticator Management|Inherited|
-|**IA-5(1) **|Authenticator Management \| Password-Based Authentication|Inherited|
-|**IA-5(6) **|Authenticator Management \| Protection of Authenticators|Inherited|
+|**IA-5(1)**|Authenticator Management \| Password-Based Authentication|Inherited|
+|**IA-5(6)**|Authenticator Management \| Protection of Authenticators|Inherited|
 |**IA-6**|Authenticator Feedback|Inherited|
 |**IA-8**|Identification and Authentication (Non-Organizational Users)|Inherited|
 
@@ -72,18 +72,18 @@ This page is used to track security control implementation and documentation for
 |---|---|---|
 |**SA-8**|Security Engineering Principles|To implement|
 |**SA-11**|Developer Security Testing and Evaluation|To implement|
-|**SA-11(1) **|Developer Security Testing and Evaluation \| Static Code Analysis|To implement|
-|**SA-11(4) **|Developer Security Testing and Evaluation \| Manual Code Reviews|To implement|
-|**SA-15(4) **|Development Process, Standards, and Tools \| Threat Modeling / Vulnerability Analysis|To implement|
+|**SA-11(1)**|Developer Security Testing and Evaluation \| Static Code Analysis|To implement|
+|**SA-11(4)**|Developer Security Testing and Evaluation \| Manual Code Reviews|To implement|
+|**SA-15(4)**|Development Process, Standards, and Tools \| Threat Modeling / Vulnerability Analysis|To implement|
 
 |Control|Control Name|Status|
 |---|---|---|
 |**SC-7**|Boundary Protection|Inherited|
 |**SC-8**|Transmission Confidentiality and Integrity|Inherited|
-|**SC-8(1) **|Transmission Confidentiality and Integrity \| Cryptographic or Alternate Physical Protection|Inherited|
+|**SC-8(1)**|Transmission Confidentiality and Integrity \| Cryptographic or Alternate Physical Protection|Inherited|
 |**SC-12**|Cryptographic Key Establishment and Management|Inherited|
 |**SC-13**|Cryptographic Protection|Inherited|
-|**SC-28(1) **|Protection of Information at Rest \| Cryptographic Protection|Partly to implement and partly Inherited|
+|**SC-28(1)**|Protection of Information at Rest \| Cryptographic Protection|Partly to implement and partly Inherited|
 
 |Control|Control Name|Status|
 |---|---|---|
