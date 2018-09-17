@@ -7,7 +7,7 @@ Many security controls are inherited either from TBS cloud environment or GCacco
 |---|---|---|---|
 |**AC-2**|Account Management|To implement|
 |**AC-2(1)**|Account Management \| Automated System Account Management|To implement|
-|**AC-3**|Access Enforcement|To implement|https://github.com/GCTC-NTGC/TalentCloud/issues/254|
+|**AC-3**|Access Enforcement|Needs automated test|https://github.com/GCTC-NTGC/TalentCloud/issues/254|
 |**AC-4**|Information Flow Enforcement|Inherited|
 |**AC-5**|Separation of Duties|To implement|https://github.com/GCTC-NTGC/TalentCloud/issues/255|
 |**AC-6**|Least Privilege|To implement|https://github.com/GCTC-NTGC/TalentCloud/issues/256|
