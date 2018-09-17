@@ -1,5 +1,8 @@
 This page is used to track security control implementation and documentation for Talent Cloud.
 
+Many security controls are inherited either from TBS cloud environment or GCaccount.
+
+
 |Control|Control Name|Status|
 |---|---|---|
 |**AC-2**|Account Management|To implement|
