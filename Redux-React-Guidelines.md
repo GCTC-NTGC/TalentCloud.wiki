@@ -26,7 +26,6 @@ List of standards:
 ## Redux Package Extensions (Middleware & Enhancers)
 
 - redux-thunk
-  - [What is a thunk?](https://daveceddia.com/what-is-a-thunk/)
 - reselect
 - re-reselect?
 - redux-api-middleware
