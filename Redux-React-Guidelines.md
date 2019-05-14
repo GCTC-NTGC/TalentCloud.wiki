@@ -19,22 +19,23 @@ List of standards:
 ## Main Packages
 
 - @types/react-redux
-- redux
-- redux-devtools-extension
-- redux-logger
+- [redux](https://redux.js.org/)
+- [redux-devtools-extension](https://github.com/zalmoxisus/redux-devtools-extension)
+- [redux-logger](https://github.com/LogRocket/redux-logger)
 
 ## Redux Package Extensions (Middleware & Enhancers)
 
-- redux-thunk
-- reselect
-- re-reselect?
-- redux-api-middleware
+- [redux-thunk](https://github.com/reduxjs/redux-thunk)
+- [reselect](https://github.com/reduxjs/reselect)
+- [re-reselect?](https://github.com/toomuchdesign/re-reselect)
+- [redux-api-middleware](https://github.com/agraboso/redux-api-middleware)
+- normalizr? 
 
 ## Testing Packages
 
-- jest
-- redux-mock-store
-- fetch-mock
+- [jest](https://jestjs.io/docs/en/getting-started)
+- [redux-mock-store](https://github.com/dmitry-zaets/redux-mock-store)
+- [fetch-mock](http://www.wheresrhys.co.uk/fetch-mock/)
 
 ## What is Redux?
 
@@ -661,3 +662,24 @@ Reselect is a simple selector library for Redux. It comes built-in with all the 
 
 ## Sources
 
+- [Handling API calls in Redux with Redux API middleware](https://engineering.thetrainline.com/handling-api-calls-in-redux-with-redux-api-middleware-c95c38816e13)
+
+- [Building Scalable, Maintainable Apps Using TypeScript and React - Kamran Ayub](https://www.youtube.com/watch?v=3ZbYCtnwPsY)
+
+- [The complete guide to static typing in "React & Redux" apps using TypeScript](https://github.com/piotrwitek/react-redux-typescript-guide)
+
+- [Working with normalized state in Redux applications](https://weareadaptive.com/2018/04/26/working-normalized-state-redux-applications/)
+
+- [Advanced Redux: Design Patterns and Practices - Nir Kaufman](https://www.youtube.com/watch?v=5gl3cCB_26M)
+
+- [React+Redux at Scale](https://www.youtube.com/watch?v=thW0yrj3sKU)
+
+- [Advanced Redux Patterns: Selectors](https://blog.brainsandbeards.com/advanced-redux-patterns-selectors-cb9f88381d74)
+
+- [Advanced Redux Patterns: Normalisation](https://blog.brainsandbeards.com/advanced-redux-patterns-normalisation-6b9a5aa46e1f)
+
+- [Redux usage with TypeScript](https://redux.js.org/recipes/usage-with-typescript)
+
+- [Normalizing State Shape](https://redux.js.org/recipes/structuring-reducers/normalizing-state-shape)
+
+- [Managing Normalized Data](https://redux.js.org/recipes/structuring-reducers/updating-normalized-data)
