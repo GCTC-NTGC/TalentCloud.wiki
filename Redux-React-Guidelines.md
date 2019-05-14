@@ -1,4 +1,4 @@
-# Redux Paradigm
+# Redux+React Paradigm
 
 List of standards:
 - IDS should be strings
