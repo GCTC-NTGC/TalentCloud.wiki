@@ -36,7 +36,7 @@ To have access to PHPCBF options (right click > Format Document), the following 
     "editor.defaultFormatter": "persoderlind.vscode-phpcbf",
   },
 ```
-On Windows, the formatting may need to be slightly different:
+On Windows, the paths must be formatted slightly differently:
 ```json
   "phpcbf.standard": "[\\Absolute\\Path\\To]\\TalentCloud\\ruleset.xml",
   "phpcbf.executablePath": ".\\vendor\\bin\\phpcbf.bat",  
