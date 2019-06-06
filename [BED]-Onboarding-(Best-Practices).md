@@ -38,8 +38,8 @@ To have access to PHPCBF options (right click > Format Document), the following 
 ```
 On Windows, the formatting may need to be slightly different:
 ```json
-  "phpcbf.executablePath": ".\\vendor\\bin\\phpcbf.bat",
   "phpcbf.standard": "[\\Absolute\\Path\\To]\\TalentCloud\\ruleset.xml",
+  "phpcbf.executablePath": ".\\vendor\\bin\\phpcbf.bat",  
 ```
 **_Note:_** The path to the PHPCBF standard must be absolute for the extension to work.
 
