@@ -19,3 +19,4 @@
 - [x] Modal
 - [x] ErrorToast
 - [x] ProgressRing
+- [x] WordCounter
