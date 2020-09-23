@@ -1,6 +1,6 @@
 # Introduction
 
-This document assumes you have already gotten your local environment up and running. If not, please go through the README-local.md file. The intend of the document is to outline basic functionality within the application to save you time clicking around and being confused.
+This document assumes you have already gotten your local environment up and running. If not, please go through the [README-local.md](https://github.com/GCTC-NTGC/TalentCloud/blob/dev/README-local.md) file. The intend of the document is to outline basic functionality within the application to save you time clicking around and being confused.
 
 # How To's
 
