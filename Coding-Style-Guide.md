@@ -1,4 +1,4 @@
-# Back-end Onboarding - Best Practices
+# Coding Style Guide
 
 [PHP Standards](https://github.com/GCTC-NTGC/TalentCloud/wiki/%5BBED%5D-Onboarding-(Best-Practices)#php-standards) **|** [IDE Integration](https://github.com/GCTC-NTGC/TalentCloud/wiki/%5BBED%5D-Onboarding-(Best-Practices)#ide-integration)
 
