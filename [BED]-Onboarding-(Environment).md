@@ -5,13 +5,12 @@
 First, let's get everything we need installed:
 * Ask another team member for their `dev` folder; it should contain:
   * Apache 2.4.X
-  * PHP 5.4.45
+  * PHP 7.2.X
   * MySQL 5.6.37
-* Install your preferred Text Editor.
+* Install your preferred Text Editor (VS Code strongly recommended).
 * [Install NetBeans (PHP Variant](https://netbeans.org/downloads/)
 * [Install MySQL Workbench](https://dev.mysql.com/downloads/workbench/)
 * Install [Git](https://git-scm.com/downloads) or [GitKraken](https://www.gitkraken.com/download)
-* [Install FileZilla](https://filezilla-project.org/download.php)
 * [Install MAMP](https://www.mamp.info/en/downloads/) (Mac Only)
 
 Next, follow these steps to get things up and running:
