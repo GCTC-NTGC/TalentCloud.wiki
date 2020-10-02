@@ -29,35 +29,35 @@ Once you have the site running locally, [this document](https://github.com/GCTC-
 
 [The Tech Stack](https://github.com/GCTC-NTGC/TalentCloud/wiki/details/Tech-Stack) Explains the most important software, frameworks and languages used for Talent Cloud.
 
-[Compilation](#site-details) webpack.mix, scss, the public folder
+[Resource Compilation](https://github.com/GCTC-NTGC/TalentCloud/wiki/details/Resource-Compilation) How to ensure new ts files and scss files are bundled into the public folder.
 
-[Data Model](#site-details) Explain Eloquent, how models are repeated in models/types.ts. Relations. Critical pieces of data model: user/manager/applicant/hr, JobPoster, Application, Skills, Criteria? 
+[Data Model](#site-details) TODO: Explain Eloquent, how models are repeated in models/types.ts. Relations. Critical pieces of data model: user/manager/applicant/hr, JobPoster, Application, Skills, Criteria? 
 
-[Database](#site-details) How to edit, create tables (migrations). Polymorphic relations.
+[Database](#site-details) TODO: How to edit, create tables (migrations). Polymorphic relations.
 
-[Testing](#site-details) jest,phpunit,testcafe. When to write tests. When to run tests.
+[Testing](#site-details) TODO: jest,phpunit,testcafe. When to write tests. When to run tests.
 
-[Debugging](#site-details) How to use debugbar, add logs in php. Where to read logs. console.log, storybook. Frontend debuging?
+[Debugging](#site-details) TODO: How to use debugbar, add logs in php. Where to read logs. console.log, storybook. Frontend debuging?
 
-[Events](#site-details) How to use laravel events to trigger things. Examples
+[Events](#site-details) TODO: How to use laravel events to trigger things. Examples
 
-[Scheduled jobs](#site-details) How to use laravel to run jobs at certain times. What we use it for
+[Scheduled jobs](#site-details) TODO: How to use laravel to run jobs at certain times. What we use it for
 
-[How a page is rendered](#site-details) Router / controller / twig / react. 
+[How a page is rendered](#site-details) TODO: Router / controller / twig / react. 
 
-[How to create a twig template](#site-details) Passing data from controllers. When/how to use View Composers. Where we ARE using view composers.
+[How to create a twig template](#site-details) TODO: Passing data from controllers. When/how to use View Composers. Where we ARE using view composers.
 
-[React guide](#site-details) Best practices for react components. Hooks. Redux for state from api. Mini-spas. routes file. Router. queries.ts. Redux guide. Formik guide. Storybook.
+[React guide](#site-details) TODO: Best practices for react components. Hooks. Redux for state from api. Mini-spas. routes file. Router. queries.ts. Redux guide. Formik guide. Storybook.
 
-[Laravl Guide](#site-details) Highlight of Laravel features we're using.
+[Laravel Guide](#site-details) TODO: Highlight of Laravel features we're using.
 
-[Talent Cloud Features](#site-details) Details on our Skill Model, on how Jobs are worked on / status changed, the HR / Manager comment feed, when do we send emails. Maybe this should be split by portal.
+[Talent Cloud Features](#site-details) TODO: Details on our Skill Model, on how Jobs are worked on / status changed, the HR / Manager comment feed, when do we send emails. Maybe this should be split by portal.
 
-[Authentication](#site-details) Default Laravel model. Our changes to middleware. How 2-factor works. How API auth works.
+[Authentication](#site-details) TODO: Default Laravel model. Our changes to middleware. How 2-factor works. How API auth works.
 
-[Authorization Models](#site-details) permissions
+[Authorization Models](#site-details) TODO: permissions
 
-[Admin Guide](#site-details) How to edit/add pages to Admin portal? Common gotchas?
+[Admin Guide](#site-details) TODO: How to edit/add pages to Admin portal? Common gotchas?
 
 ## Resources
 
