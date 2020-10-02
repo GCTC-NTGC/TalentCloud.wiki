@@ -23,7 +23,7 @@ A logged in user can complete Applications for jobs, view their in-progress or p
 
 The settings page is used to modify data common to all types of User (applicants, managers, HR an admins): name, email, password, and 2-factor Auth settings. This page also appears on the Manager and HR portals.
 
-In the code, twig templates for pages on the Applicant portal are mostly saved under `/resources/views/applicant`, though views common to several portals may be in other folder, such as `/resources/views/common` and `/resources/views/auth`. Some portions of the applicant portal, including the Application as large React components, saved under `/resources/assets/js/components/`.
+In the code, twig templates for pages on the Applicant portal are mostly saved under `/resources/views/applicant`, though views common to several portals may be in other folder, such as `/resources/views/common` and `/resources/views/auth`. Some portions of the applicant portal, including the Application, are built as large React components saved under `/resources/assets/js/components/`.
 
 ## Manager Portal
 

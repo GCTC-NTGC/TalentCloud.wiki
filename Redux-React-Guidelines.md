@@ -1,7 +1,7 @@
 # Redux+React Paradigm
 
 List of standards:
-- IDS should be strings
+- IDs should be strings
 - reducers should be exported with name `initState()`
 - .... please add more as needed
 
