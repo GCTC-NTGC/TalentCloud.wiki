@@ -27,9 +27,9 @@ Once you have the site running locally, [this document](https://github.com/GCTC-
 
 ## Site Details
 
-[The Tech Stack](https://github.com/GCTC-NTGC/TalentCloud/wiki/details/Tech-Stack) Explains the most important software, frameworks and languages used for Talent Cloud.
+[The Tech Stack](https://github.com/GCTC-NTGC/TalentCloud/wiki/Tech-Stack) Explains the most important software, frameworks and languages used for Talent Cloud.
 
-[Resource Compilation](https://github.com/GCTC-NTGC/TalentCloud/wiki/details/Resource-Compilation) How to ensure new ts files and scss files are bundled into the public folder.
+[Resource Compilation](https://github.com/GCTC-NTGC/TalentCloud/wiki/Resource-Compilation) How to ensure new ts files and scss files are bundled into the public folder.
 
 [Data Model](#site-details) TODO: Explain Eloquent, how models are repeated in models/types.ts. Relations. Critical pieces of data model: user/manager/applicant/hr, JobPoster, Application, Skills, Criteria? 
 
