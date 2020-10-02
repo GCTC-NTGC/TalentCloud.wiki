@@ -27,7 +27,7 @@ Once you have the site running locally, [this document](https://github.com/GCTC-
 
 ## Site Details
 
-[The Tech Stack](#site-details) Explain how Laravel, twig, scss, and react and ts fit together
+[The Tech Stack](https://github.com/GCTC-NTGC/TalentCloud/wiki/details/Tech-Stack) Explains the most important software, frameworks and languages used for Talent Cloud.
 
 [Compilation](#site-details) webpack.mix, scss, the public folder
 
