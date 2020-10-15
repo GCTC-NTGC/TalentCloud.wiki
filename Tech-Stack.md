@@ -17,7 +17,7 @@ These are the most important software, frameworks, and languages that make up Ta
 
 The server runs using Nginx and PHP, with a Postgres database. Config files for Nginx and PHP, and initialization scripts for the database, can be found in the `/etc` folder. (The decision to use Nginx and Postgres over alternatives was mostly based on technicalities of the GoC server hosting environment.)
 
-The server backend uses the [Laravel framework](https://laravel.com/docs/), a popular PHP server framework which provides a lot of functionality out of the box, and opiniated patterns to follow. It has determined the overal folder structure of the project.
+The server backend uses the [Laravel framework](https://laravel.com/docs/), a popular PHP server framework which provides a lot of functionality out of the box, and opinionated patterns to follow. It has determined the overall folder structure of the project.
 
 Static HTML pages are built with [Twig](https://twig.symfony.com/), a templating engine. They are found at `/resources/views`, and have the `.html.twig` file ending.
 
