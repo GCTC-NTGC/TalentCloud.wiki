@@ -7,7 +7,7 @@ We currently use three testing frameworks:
 - TestCafe, for browser tests that interact with pages like a user would
 
 ## PHPUnit
-PHPUnit uses environment variables from the .env.travis file. Before running tests, you must configure the testing database by entering the Postgres CLI with `psql -U talentcloud`, then running `create database testing with owner talentcloud`.
+PHPUnit uses environment variables from the .env.travis file. Before running tests, you must create the testing database with the command `psql -U talentcloud -c "create database testing with owner talentcloud"`.
 
 You can run tests from the project folder with the command `vendor/bin/phpunit`. You may find the following options useful:
 - `--no-coverage`: skips outputting testing coverage data. Keeps terminal output cleaner when you only want to know which tests failed.
