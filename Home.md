@@ -13,7 +13,7 @@ The first step will be to host an instance of the Talent Cloud server locally, t
 If you're interested in running everything in Docker containers, check out out our [tc-docker repository](https://github.com/GCTC-NTGC/tc-docker) and README. 
 
 #### Everything Local
-If you want to install and run all the software locally (which may improve performance) please reference [this README](https://github.com/GCTC-NTGC/TalentCloud/blob/dev/README.md).
+If you want to install and run all the software locally (which may improve performance) please reference [this README](https://github.com/GCTC-NTGC/TalentCloud/blob/dev/README-local.md).
 
 ### Code Standards
 Next, check our [coding style guide](https://github.com/GCTC-NTGC/TalentCloud/wiki/Coding-Style-Guide).
