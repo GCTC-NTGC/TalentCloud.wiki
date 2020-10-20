@@ -13,6 +13,6 @@ You can run tests from the project folder with the command `vendor/bin/phpunit`.
 - `--no-coverage`: skips outputting testing coverage data. Keeps terminal output cleaner when you only want to know which tests failed.
 - `--filter <Name of file or function>`: runs only tests that match the given string.
 
-Note that if you are using Docker, you will need to run the `psql` and `phpunit` commands in their respective containers.
+Note that if you are using Docker, you will need to run the `psql` and `phpunit` commands in the postgres and talentcloud containers, respectively.
 
 ## To be continued...
