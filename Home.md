@@ -25,6 +25,9 @@ If you use the recommended VS Code, the style guide will also help you set up li
 ### Exploring the Site
 Once you have the site running locally, [this document](https://github.com/GCTC-NTGC/TalentCloud/wiki/Getting-Started-with-the-UI) will help you understand the various high-level features of the site.
 
+### Automated tests
+See [this document](https://github.com/GCTC-NTGC/TalentCloud/wiki/Testing-Guide) on how and when to write automated tests.
+
 ## Site Details
 
 [The Tech Stack](https://github.com/GCTC-NTGC/TalentCloud/wiki/Tech-Stack) Explains the most important software, frameworks and languages used for Talent Cloud.
