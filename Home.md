@@ -68,5 +68,6 @@ See [this document](https://github.com/GCTC-NTGC/TalentCloud/wiki/Testing-Guide)
 * [GitLens](https://marketplace.visualstudio.com/items?itemName=eamodio.gitlens)
 
 ### Useful software
+* [Postico](https://eggerapps.at/postico/)
 
 ### Recommended reading
