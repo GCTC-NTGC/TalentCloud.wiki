@@ -1,6 +1,6 @@
 # Coding Style Guide
 
-[PHP Standards](https://github.com/GCTC-NTGC/TalentCloud/wiki/%5BBED%5D-Onboarding-(Best-Practices)#php-standards) **|** [IDE Integration](https://github.com/GCTC-NTGC/TalentCloud/wiki/%5BBED%5D-Onboarding-(Best-Practices)#ide-integration)
+[PHP Standards](https://github.com/GCTC-NTGC/TalentCloud/wiki/Coding-Style-Guide#php-standards) **|** [TypeScript Standards](https://github.com/GCTC-NTGC/TalentCloud/wiki/Coding-Style-Guide#typescript-standards) **|** [IDE Integration](https://github.com/GCTC-NTGC/TalentCloud/wiki/Coding-Style-Guide#ide-integration)
 
 ***
 
@@ -19,9 +19,47 @@ Our [custom ruleset file](https://github.com/GCTC-NTGC/TalentCloud/blob/dev/rule
 
 The commenting standards are set to "warning" severity (green underline) as they do not affect code performance.
 
+## TypeScript Standards
+
+The Talent Cloud team uses ESLint for both linting and formatting our TypeScript files.
+
+Our [ESLint config](https://github.com/GCTC-NTGC/TalentCloud/blob/dev/.eslintrc.json) is set up to combine React's and Typescripts linting rules (helping to avoid common mistakes), Airbnb's quite rigorous [style guide](https://github.com/airbnb/javascript), and integrates the [Prettier](https://github.com/prettier/prettier) code formatter. We have also customized several linting and formatting rules in [.eslintrc.json](https://github.com/GCTC-NTGC/TalentCloud/blob/dev/.eslintrc.json) and [.prettierrc.json](https://github.com/GCTC-NTGC/TalentCloud/blob/dev/.prettierrc.json).
+
+All the packages and plugins required to run ESLint are part of our npm dev dependencies, so you can run the linter with the following command:
+```
+npx eslint .\resources\assets\js\**\*.ts .\resources\assets\js\**\*.tsx
+```
+You may have eslint fix common mistakes and run the code formatter by including the `--fix` option. **It is recommended to always do this before committing code**, to ensure consistent code formatting.
+```
+npx eslint .\resources\assets\js\**\*.ts .\resources\assets\js\**\*.tsx --fix
+```
+Alternatively, see below for recommendations on how to have this run automatically in VSCode.
+
 ## IDE Integration
 
 Talent Cloud uses [Visual Studio Code](https://code.visualstudio.com/) for a code editor, and in order to enforce standards a settings file has been [committed to the repository.](https://github.com/GCTC-NTGC/TalentCloud/blob/dev/.vscode/settings.json)
+
+### Automatic TypeScript Linting/Formatting
+The following extension is recommended:
+- [ESLint](https://marketplace.visualstudio.com/items?itemName=dbaeumer.vscode-eslint)
+
+Add the following to the **User** settings file in Visual Studio Code:
+```json
+  "eslint.format.enable": true,
+  "[typescript]": {
+    "editor.defaultFormatter": "dbaeumer.vscode-eslint"
+  },
+```
+The checked-in workspace settings for VSCode already includes the following setting:
+```json
+  "editor.codeActionsOnSave": {
+    "source.fixAll.eslint": true
+  },
+```
+Now, whenever a typescript file is saved, ESLint should run (with fixes and code formatting) automatically.
+
+
+### Automatic PHP Linting/Formatting
 
 The following extensions are recommended to ensure code standards are displayed correctly:
 - [PHP Intelliphense](https://marketplace.visualstudio.com/items?itemName=bmewburn.vscode-intelephense-client)
