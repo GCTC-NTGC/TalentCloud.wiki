@@ -34,6 +34,10 @@ See [this document](https://github.com/GCTC-NTGC/TalentCloud/wiki/Testing-Guide)
 
 [Resource Compilation](https://github.com/GCTC-NTGC/TalentCloud/wiki/Resource-Compilation) How to ensure new ts files and scss files are bundled into the public folder.
 
+[Writing Performant Queries](https://github.com/GCTC-NTGC/TalentCloud/wiki/Writing-performant-queries) Tips and Tricks on writing performant database queries, and finding problematic ones.
+
+### Pending documentation
+
 [Data Model](#site-details) TODO: Explain Eloquent, how models are repeated in models/types.ts. Relations. Critical pieces of data model: user/manager/applicant/hr, JobPoster, Application, Skills, Criteria? 
 
 [Database](#site-details) TODO: How to edit, create tables (migrations). Polymorphic relations.
