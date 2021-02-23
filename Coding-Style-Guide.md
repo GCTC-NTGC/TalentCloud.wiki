@@ -23,9 +23,9 @@ The commenting standards are set to "warning" severity (green underline) as they
 
 The Talent Cloud team uses ESLint for both linting and formatting our TypeScript files.
 
-Our [ESLint config](https://github.com/GCTC-NTGC/TalentCloud/blob/dev/.eslintrc.json) is set up to combine React's and Typescripts linting rules (helping to avoid common mistakes), Airbnb's quite rigorous [style guide](https://github.com/airbnb/javascript), and integrates the [Prettier](https://github.com/prettier/prettier) code formatter. We have also customized several linting and formatting rules in [.eslintrc.json](https://github.com/GCTC-NTGC/TalentCloud/blob/dev/.eslintrc.json) and [.prettierrc.json](https://github.com/GCTC-NTGC/TalentCloud/blob/dev/.prettierrc.json).
+Our [ESLint config](https://github.com/GCTC-NTGC/TalentCloud/blob/dev/.eslintrc.json) is set up to combine React's and TypeScript's linting rules (helping to avoid common mistakes), Airbnb's quite rigorous [style guide](https://github.com/airbnb/javascript), and integrates the [Prettier](https://github.com/prettier/prettier) code formatter. We have also customized several linting and formatting rules in [.eslintrc.json](https://github.com/GCTC-NTGC/TalentCloud/blob/dev/.eslintrc.json) and [.prettierrc.json](https://github.com/GCTC-NTGC/TalentCloud/blob/dev/.prettierrc.json).
 
-All the packages and plugins required to run ESLint are part of our npm dev dependencies, so you can run the linter with the following command:
+All the packages and plugins required to run ESLint are part of our npm devDependencies, so you can run the linter with the following command:
 ```
 npx eslint .\resources\assets\js\**\*.ts .\resources\assets\js\**\*.tsx
 ```
@@ -56,15 +56,15 @@ The checked-in workspace settings for VSCode already includes the following sett
     "source.fixAll.eslint": true
   },
 ```
-Now, whenever a typescript file is saved, ESLint should run (with fixes and code formatting) automatically.
+Now, whenever a TypeScript file is saved, ESLint should run (with fixes and code formatting) automatically.
 
 
 ### Automatic PHP Linting/Formatting
 
 The following extensions are recommended to ensure code standards are displayed correctly:
-- [PHP Intelliphense](https://marketplace.visualstudio.com/items?itemName=bmewburn.vscode-intelephense-client)
+- [PHP Intelephense](https://marketplace.visualstudio.com/items?itemName=bmewburn.vscode-intelephense-client)
 - [PHP Code Beautifier and Fixer](https://marketplace.visualstudio.com/items?itemName=persoderlind.vscode-phpcbf)
-- [PHP Code Sniffer](https://marketplace.visualstudio.com/items?itemName=ikappas.phpcs)
+- [PHP CodeSniffer](https://marketplace.visualstudio.com/items?itemName=ikappas.phpcs)
 
 To have access to PHPCBF options (right click > Format Document), the following should be added to the **User** settings file in Visual Studio Code:
 ```json
